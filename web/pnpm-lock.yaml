@@ -10,7 +10,7 @@ importers:
     dependencies:
       '@generouted/react-router':
         specifier: ^1.19.9
-        version: 1.20.2(react-router@8.3.0(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react@19.2.4)(vite@6.4.6(@types/node@22.15.14)(jiti@2.4.2)(yaml@2.7.1))
+        version: 1.20.2(react-router@8.5.1(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react@19.2.4)(vite@6.4.6(@types/node@22.15.14)(jiti@2.4.2)(yaml@2.7.1))
       '@tanstack/react-query':
         specifier: ^5.62.10
         version: 5.91.0(react@19.2.4)
@@ -31,7 +31,7 @@ importers:
         version: 19.2.4(react@19.2.4)
       react-router:
         specifier: ^8.0.0
-        version: 8.3.0(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+        version: 8.5.1(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       valibot:
         specifier: ^1.0.0
         version: 1.4.2(typescript@5.9.3)
@@ -845,6 +845,9 @@ packages:
   '@parcel/watcher@2.5.6':
     resolution: {integrity: sha512-tmmZ3lQxAe/k/+rNnXQRawJ4NjxO2hqiOLTHvWchtGZULp4RyFeh6aU4XdOYBFe2KE1oShQTv4AblOs2iOrNnQ==}
     engines: {node: '>= 10.0.0'}
+
+  '@remix-run/route-pattern@0.22.1':
+    resolution: {integrity: sha512-czdGJWh09Lapvcqt7Vb09KlrU2PhRJ8xQaI+AItTuD9aDJ5MAgxnS38lnys6Ll+6RJEqPiaUqTwIQhVLwFvv+w==}
 
   '@repeaterjs/repeater@3.0.6':
     resolution: {integrity: sha512-Javneu5lsuhwNCryN+pXH93VPQ8g0dBX7wItHFgYiwQmzE1sVdg5tWHiOgHywzL2W21XQopa7IwIEnNbmeUJYA==}
@@ -1790,13 +1793,19 @@ packages:
     resolution: {integrity: sha512-z6F7K9bV85EfseRCp2bzrpyQ0Gkw1uLoCel9XBVWPg/TjRj94SkJzUTGfOa4bs7iJvBWtQG0Wq7wnI0syw3EBQ==}
     engines: {node: '>=0.10.0'}
 
-  react-router@8.3.0:
-    resolution: {integrity: sha512-qyPMvW83jGIct3yiieisxdk9M745anqhpIMKN5m1t6yBMfgVPpt77aHOqs5fUlEJRMCGffg9BaQLH9oPVOL7xQ==}
+  react-router@8.5.1:
+    resolution: {integrity: sha512-5u1eQ46QjuXjNfEnLwzrnou1Bm5dquO3xjVYkkMYCudtkicD2AQHtx+fvXzPATtPJx8TW6DR1x1TDRqsfHyZBw==}
     engines: {node: '>=22.22.0'}
     peerDependencies:
+      '@types/react': '>=19.2.0'
+      '@types/react-dom': '>=19.2.0'
       react: '>=19.2.7'
       react-dom: '>=19.2.7'
     peerDependenciesMeta:
+      '@types/react':
+        optional: true
+      '@types/react-dom':
+        optional: true
       react-dom:
         optional: true
 
@@ -2446,12 +2455,12 @@ snapshots:
 
   '@fastify/busboy@3.1.1': {}
 
-  '@generouted/react-router@1.20.2(react-router@8.3.0(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react@19.2.4)(vite@6.4.6(@types/node@22.15.14)(jiti@2.4.2)(yaml@2.7.1))':
+  '@generouted/react-router@1.20.2(react-router@8.5.1(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(react-dom@19.2.4(react@19.2.4))(react@19.2.4))(react@19.2.4)(vite@6.4.6(@types/node@22.15.14)(jiti@2.4.2)(yaml@2.7.1))':
     dependencies:
       fast-glob: 3.3.3
       generouted: 1.20.2(vite@6.4.6(@types/node@22.15.14)(jiti@2.4.2)(yaml@2.7.1))
       react: 19.2.4
-      react-router: 8.3.0(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+      react-router: 8.5.1(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       vite: 6.4.6(@types/node@22.15.14)(jiti@2.4.2)(yaml@2.7.1)
 
   '@gql.tada/internal@1.0.9(graphql@16.13.1)(typescript@5.9.3)':
@@ -3055,6 +3064,8 @@ snapshots:
       '@parcel/watcher-win32-arm64': 2.5.6
       '@parcel/watcher-win32-ia32': 2.5.6
       '@parcel/watcher-win32-x64': 2.5.6
+
+  '@remix-run/route-pattern@0.22.1': {}
 
   '@repeaterjs/repeater@3.0.6': {}
 
@@ -3961,11 +3972,14 @@ snapshots:
 
   react-refresh@0.17.0: {}
 
-  react-router@8.3.0(react-dom@19.2.4(react@19.2.4))(react@19.2.4):
+  react-router@8.5.1(@types/react-dom@19.2.3(@types/react@19.2.14))(@types/react@19.2.14)(react-dom@19.2.4(react@19.2.4))(react@19.2.4):
     dependencies:
+      '@remix-run/route-pattern': 0.22.1
       cookie-es: 3.1.1
       react: 19.2.4
     optionalDependencies:
+      '@types/react': 19.2.14
+      '@types/react-dom': 19.2.3(@types/react@19.2.14)
       react-dom: 19.2.4(react@19.2.4)
 
   react@19.2.4: {}
