@@ -41,7 +41,7 @@ jobs:
 
       - name: Restore direnv cache
         id: cache-direnv
-        uses: actions/cache/restore@27d5ce7f107fe9357f9df03efb73ab90386fccae # v5.0.5
+        uses: actions/cache/restore@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
         with:
           path: /opt/pipx_bin/direnv
           key: ${{ runner.os }}-direnv-cache
@@ -53,7 +53,7 @@ jobs:
 
       - name: Save direnv cache
         if: steps.cache-direnv.outputs.cache-hit != 'true'
-        uses: actions/cache/save@27d5ce7f107fe9357f9df03efb73ab90386fccae # v5.0.5
+        uses: actions/cache/save@caa296126883cff596d87d8935842f9db880ef25 # v5.1.0
         with:
           path: /opt/pipx_bin/direnv
           key: ${{ runner.os }}-direnv-cache
